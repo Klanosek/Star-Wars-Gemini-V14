@@ -1,0 +1,63 @@
+{{#contains items "type" "forcepower"}}
+{{#if (or (eq actor.flags.starwarsffg.config.enableForcePool undefined) (eq actor.flags.starwarsffg.config.enableForcePool true) )}}
+<ul class="talent-list">
+  <li class="talents-header flexrow">
+    <div class="header-name">{{localize "SWFFG.ForcePower"}} <a class="fh-open-hub-btn" title="Open SWFFG Force Hub"><i class="fa-solid fa-jedi"></i> Force Hub</a></div>
+    <div></div>
+  </li>
+
+  <ul class="talent-list">
+    {{#each items as |item id|}} {{#iff item.type '==' 'forcepower'}}
+    <li class="item flexrow forcepower" data-item-id="{{item._id}}">
+      <div class="item-name">
+        <div>{{item.name}}</div>
+        <div class="fp-actor-meta">
+          <span class="fp-commit-box" title="Committed Force Dice">
+            <span>Committed:</span>
+            <a class="fp-commit-btn fp-commit-dec" data-item-id="{{item._id}}">-</a>
+            <strong>{{#if item.system.committed}}{{item.system.committed}}{{else}}0{{/if}}</strong>
+            <a class="fp-commit-btn fp-commit-inc" data-item-id="{{item._id}}">+</a>
+          </span>
+          {{#if item.system.linkedSkill}}
+          <span title="Linked Skill"><i class="fas fa-link"></i> {{item.system.linkedSkill}}</span>
+          {{/if}}
+          {{#if item.system.opposedSkill}}
+          <span title="Opposed Defense Skill">vs {{item.system.opposedSkill}}</span>
+          {{/if}}
+        </div>
+      </div>
+      <div class="force-powers">
+        <ul>
+          <li class="talents-header flexrow">
+            <div class="header-name">{{localize "SWFFG.SkillsName"}}</div>
+            <div>{{localize "SWFFG.SkillsRank"}}</div>
+          </li>
+          <ul class="items-list">
+            {{#each item.powerUpgrades as |upgrade name|}}
+            <li class="force-power flexrow" data-item-id="{{item._id}}" data-desc="{{upgrade.description}}" data-upgrade-name="{{upgrade.name}}">
+              <div class="item-name">{{upgrade.name}}</div>
+              <div>{{upgrade.rank}}</div>
+            </li>
+            {{/each}}
+          </ul>
+        </ul>
+      </div>
+      <div class="item-controls">
+        <a class="item-control item-fp" title="Roll Power"><i class="fas fa-dice-d20"></i></a>
+        <a class="item-control item-edit" title="Edit Item"><i class="fas fa-edit"></i></a>
+        <a class="item-control item-delete" title="Delete Item"><i class="fas fa-trash"></i></a>
+      </div>
+    </li>
+    {{/iff}} {{/each}}
+  </ul>
+</ul>
+{{else}}
+<div class="force-conflict">
+  <span>Conflict: Unit has Force Powers but the Force Dice Pool is disabled</span>
+  <div>
+    <input type="button" class="enable-dice-pool" value="Enable Dice Pool"/>
+    <input type="button" class="remove-force-powers" value="Remove Force Powers"/>
+  </div>
+</div>
+{{/if}}
+{{/contains}}

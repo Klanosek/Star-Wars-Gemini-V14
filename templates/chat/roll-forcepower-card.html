@@ -1,0 +1,22 @@
+<div class="item-display swffg-fp-chat-card" data-item-id="{{system._id}}">
+  {{#iff (defaultImage system.img) '!=' true}}
+    <img class="item-image" src="{{system.img}}" />
+  {{/iff}}
+  <h2 class="item-name">{{system.name}}</h2>
+  <div class="item-details">
+    {{{system.system.prettyDesc}}}
+    {{#if system.system.textProperties.length}}
+    <div class="fp-learned-upgrades">
+      <div class="fp-upgrades-label">Purchased Force Upgrades:</div>
+      <div class="item-properties">
+        {{#each system.system.textProperties}}
+        <details class="fp-upgrade-pill">
+          <summary>{{{this.name}}}{{#if this.rank}} <span class="fp-rank">({{this.rank}})</span>{{/if}}</summary>
+          <div class="fp-upgrade-desc">{{{this.description}}}</div>
+        </details>
+        {{/each}}
+      </div>
+    </div>
+    {{/if}}
+  </div>
+</div>

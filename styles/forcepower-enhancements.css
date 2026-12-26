@@ -1,0 +1,163 @@
+.forcepower-roll-config {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 10px;
+  margin: 4px 0 6px 0;
+  background: rgba(0, 0, 0, 0.14);
+  border: 1px solid rgba(128, 128, 128, 0.35);
+  border-radius: 4px;
+  font-size: 12px;
+}
+
+.forcepower-roll-config .fp-cfg-field {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.forcepower-roll-config label {
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.forcepower-roll-config select,
+.forcepower-roll-config input[type="number"] {
+  height: 24px;
+  padding: 1px 4px;
+  font-size: 12px;
+}
+
+.forcepower-roll-config input[type="number"] {
+  width: 48px;
+  text-align: center;
+}
+
+.forcepower-roll-config .fp-sheet-roll {
+  margin-left: auto;
+  height: 26px;
+  padding: 0 10px;
+  line-height: 24px;
+  cursor: pointer;
+}
+
+.fp-actor-meta {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+  opacity: 0.85;
+  margin-top: 2px;
+}
+
+.fp-commit-box {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 1px 6px;
+  border: 1px solid rgba(128, 128, 128, 0.4);
+  border-radius: 3px;
+  background: rgba(0, 0, 0, 0.1);
+}
+
+.fp-commit-box .fp-commit-btn {
+  cursor: pointer;
+  padding: 0 3px;
+  font-weight: bold;
+}
+
+.swffg-fp-chat-card .fp-learned-upgrades {
+  margin-top: 6px;
+}
+
+.swffg-fp-chat-card .fp-upgrades-label {
+  font-size: 11px;
+  font-weight: 700;
+  opacity: 0.8;
+  margin-bottom: 4px;
+}
+
+.swffg-fp-chat-card details.fp-upgrade-pill {
+  margin: 3px 0;
+  padding: 3px 6px;
+  border: 1px solid rgba(128, 128, 128, 0.35);
+  border-radius: 3px;
+  background: rgba(0, 0, 0, 0.06);
+  font-size: 12px;
+}
+
+.swffg-fp-chat-card details.fp-upgrade-pill summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.swffg-fp-chat-card details.fp-upgrade-pill .fp-upgrade-desc {
+  margin-top: 4px;
+  padding-top: 4px;
+  border-top: 1px solid rgba(128, 128, 128, 0.25);
+  font-size: 11px;
+}
+
+.swffg-darkside-panel {
+  margin-top: 8px;
+  padding: 6px 8px;
+  border: 1px solid rgba(150, 30, 30, 0.55);
+  border-radius: 4px;
+  background: rgba(90, 12, 12, 0.14);
+}
+
+.swffg-darkside-panel.is-resolved {
+  border-color: rgba(45, 130, 65, 0.55);
+  background: rgba(35, 105, 50, 0.14);
+}
+
+.swffg-darkside-controls {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.swffg-darkside-qty {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.swffg-darkside-qty input {
+  width: 44px;
+  height: 24px;
+  text-align: center;
+}
+
+.swffg-use-darkside-btn {
+  flex: 1;
+  height: 26px;
+  line-height: 22px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  border: 1px solid rgba(180, 40, 40, 0.7);
+  background: rgba(135, 22, 22, 0.85);
+  color: #fff;
+  border-radius: 3px;
+}
+
+.swffg-use-darkside-btn:hover {
+  background: rgba(165, 28, 28, 0.95);
+}
+
+.swffg-darkside-hint {
+  margin-top: 4px;
+  font-size: 11px;
+  opacity: 0.85;
+}
+
+.swffg-darkside-resolved {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+}
