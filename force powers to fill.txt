@@ -1,26 +1,26 @@
-Impact.mp3 — Move: Hurl Object (uderzenie głazu — już podpięte na 700 ms!)
-Athletics.mp3 — Enhance: Athletics
-Coordination.mp3 — Enhance: Coordination
-Resilience.mp3 — Enhance: Resilience
-Protect.mp3 — Protect
-Heal.mp3 — Heal
-Harm.mp3 — Harm
-ReadThoughts.mp3 — Sense: Read Thoughts (lokalny)
-Bind.mp3 — Bind
-MindTrick.mp3 — Influence: Mind Trick
-MindStrain.mp3 — Influence: Mind Strain
-Misdirect.mp3 — Misdirect
-Suppress.mp3 — Suppress
-Foresee.mp3 — Foresee (lokalny)
-BattleMeditation.mp3 — Battle Meditation
-Seek.mp3 — Seek (lokalny)
-Manipulate.mp3 — Manipulate
-Flow.mp3 — Ebb/Flow: Flow
-Ebb.mp3 — Ebb/Flow: Ebb
-Farsight.mp3 — Farsight (lokalny)
-Alter.mp3 — Alter
-Conjure.mp3 — Conjure
-Imbue.mp3 — Imbue
-Aura.mp3 — Talenty / moce autorskie
-Mind.mp3 — Moce autorskie z testem przeciwstawnym
-Fail.mp3 — Globalna porażka rzutu
+- `Impact.mp3` — Move: Hurl Object (boulder impact — already configured with a 700 ms delay!)
+- `Athletics.mp3` — Enhance: Athletics
+- `Coordination.mp3` — Enhance: Coordination
+- `Resilience.mp3` — Enhance: Resilience
+- `Protect.mp3` — Protect
+- `Heal.mp3` — Heal
+- `Harm.mp3` — Harm
+- `ReadThoughts.mp3` — Sense: Read Thoughts (local implementation)
+- `Bind.mp3` — Bind
+- `MindTrick.mp3` — Influence: Mind Trick
+- `MindStrain.mp3` — Influence: Mind Strain
+- `Misdirect.mp3` — Misdirect
+- `Suppress.mp3` — Suppress
+- `Foresee.mp3` — Foresee (local implementation)
+- `BattleMeditation.mp3` — Battle Meditation
+- `Seek.mp3` — Seek (local implementation)
+- `Manipulate.mp3` — Manipulate
+- `Flow.mp3` — Ebb/Flow: Flow
+- `Ebb.mp3` — Ebb/Flow: Ebb
+- `Farsight.mp3` — Farsight (local implementation)
+- `Alter.mp3` — Alter
+- `Conjure.mp3` — Conjure
+- `Imbue.mp3` — Imbue
+- `Aura.mp3` — Talents / custom powers
+- `Mind.mp3` — Custom powers with opposed checks
+- `Fail.mp3` — Global roll failure
